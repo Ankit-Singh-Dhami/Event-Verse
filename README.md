@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+EventVerse – Event Management Platform
 
-## Getting Started
+EventVerse is a web application designed to solve a common problem in communities, colleges, and organizations where people often miss out on events and workshops due to lack of awareness or easy registration systems.
 
-First, run the development server:
+The platform provides a centralized place where users can discover events, register instantly, and connect with other participants, while organizers can create and manage events efficiently.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Problem
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Many workshops and events suffer from low participation because people do not know about them or the registration process is complicated. Organizers also struggle to manage registrations and communicate with participants.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Solution
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+EventVerse solves this by creating a simple and modern event discovery platform where:
 
-## Learn More
+Users can browse upcoming events and workshops
 
-To learn more about Next.js, take a look at the following resources:
+Participants can register quickly through the website
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Organizers can add and manage events easily
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Users receive free participation certificates
 
-## Deploy on Vercel
+Participants can connect with other attendees
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This makes event participation more accessible, organized, and engaging.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Key Features
+
+Event discovery dashboard
+
+Easy event registration
+
+Organizer event creation and management
+
+Free certificate generation for participants
+
+Participant networking and connection
+
+Secure authentication system
+
+Tech Stack
+
+The application is built using modern web technologies:
+
+Frontend: Next.js
+
+Database: Convex
+
+Authentication: Clerk
+
+Impact
+
+EventVerse helps communities and organizations increase event participation, simplify event management, and build stronger connections between participants.
