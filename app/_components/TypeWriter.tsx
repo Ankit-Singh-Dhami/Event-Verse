@@ -1,5 +1,6 @@
 "use client";
 import { TypewriterEffectSmooth } from "@/components/ui/typewriter-effect";
+import { SignInButton, SignUpButton } from "@clerk/nextjs";
 
 export function TypewriterEffectSmoothDemo() {
   const words = [
@@ -9,27 +10,33 @@ export function TypewriterEffectSmoothDemo() {
     { text: "with" },
     {
       text: "Event Verse.",
-      className: "text-blue-500 dark:text-blue-500",
+      className: "text-blue-600 dark:text-blue-500",
     },
   ];
 
   return (
-    <div className="flex flex-col items-center justify-center h-[20rem]">
-      <p className="text-neutral-600 dark:text-neutral-200 text-xs sm:text-base">
-        Your campus. Your events. One powerful platform.
-      </p>
+    <section className="relative flex flex-col items-center justify-center overflow-hidden px-6 py-24 text-center">
+      <div className="mx-auto flex w-full max-w-4xl flex-col items-center rounded-3xl border border-neutral-200 bg-neutral-50/80 px-6 py-16 backdrop-blur-md dark:border-neutral-800 dark:bg-neutral-900/50">
+        <p className="mb-2 text-xs font-medium uppercase tracking-widest text-neutral-500 sm:text-sm dark:text-neutral-400">
+          Your campus. Your events. One powerful platform.
+        </p>
 
-      <TypewriterEffectSmooth words={words} />
+        <TypewriterEffectSmooth words={words} />
 
-      <div className="flex flex-col md:flex-row space-y-4 md:space-y-0 space-x-0 md:space-x-4 mt-6">
-        <button className="w-40 h-10 rounded-xl bg-black border dark:border-white border-transparent text-white text-sm">
-          Explore Events
-        </button>
+        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+          <SignInButton mode="modal">
+            <button className="h-11 w-44 rounded-xl bg-blue-600 text-sm font-semibold text-white shadow-md shadow-blue-500/20 transition hover:bg-blue-700">
+              Explore Events
+            </button>
+          </SignInButton>
 
-        <button className="w-40 h-10 rounded-xl bg-white text-black border border-black text-sm">
-          Sign Up
-        </button>
+          <SignUpButton mode="modal">
+            <button className="h-11 w-44 rounded-xl border border-neutral-300 bg-white text-sm font-semibold text-neutral-900 transition hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-950 dark:text-white dark:hover:bg-neutral-800">
+              Sign Up Free
+            </button>
+          </SignUpButton>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
